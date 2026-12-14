@@ -1,0 +1,3 @@
+Dix appareils portatifs et rallonges arrivent tour à tour sur un établi d'inspection. Après l'autotest préalable du testeur et une prise en main guidée optionnelle, le stagiaire identifie la classe de chaque équipement (classe I, classe II, cordon ou multiprise parafoudre), inspecte le boîtier, le cordon et la fiche, exécute les essais électriques requis sur le testeur PAT simulé en l'absence de défaut visuel, pose une étiquette Conforme ou Hors service, puis range l'appareil dans le bac Conforme ou le coffre de quarantaine.
+
+Le module a été réalisé pour un organisme de formation agréé australien, qui l'utilise pour évaluer la compétence UEERL0003 d'inspection et d'essai en service selon la norme AS/NZS 3760.
